@@ -1,15 +1,11 @@
 class Solution(object):
     def lengthOfLongestSubstring(self, s):
-        arr = []
-        ans = 0
-
+        a=[]
+        ans=0
         for i in s:
-            if i in arr:
-                arr = arr[arr.index(i) + 1:]
-
-            arr.append(i)
-
-            if len(arr) > ans:
-                ans = len(arr)
-
+            if i in a:
+                a=a[a.index(i)+1:]
+            a.append(i)
+            if ans<len(a):
+                ans=len(a)
         return ans
