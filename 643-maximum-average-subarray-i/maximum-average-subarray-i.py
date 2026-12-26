@@ -1,12 +1,14 @@
 class Solution(object):
     def findMaxAverage(self, nums, k):
-        maxx=sum(nums[:k])
-        w=[]
-        w.append(maxx)
         a,b=0,k
+        ans=sum(nums[:k])
+        anss=ans
         while b<len(nums):
-            maxx=(maxx-nums[a])+nums[b]
-            w.append(maxx)
+            if anss<ans+nums[b]-nums[a]:
+                anss=ans+nums[b]-nums[a]
+            ans=ans+nums[b]-nums[a]
             a+=1
             b+=1
-        return (max(w)+0.0)/k
+        return (anss+0.0)/k
+
+
