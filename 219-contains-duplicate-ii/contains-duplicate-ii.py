@@ -7,10 +7,8 @@ class Solution(object):
             if nums[i] not in d:
                 d[nums[i]]=i
             else:
-                
                 if i-d[nums[i]]<=k:
                     return True
                 else:
                     d[nums[i]]=i
-
         return False
