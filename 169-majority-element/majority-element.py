@@ -1,6 +1,11 @@
 class Solution(object):
     def majorityElement(self, nums):
-        n=len(nums)//2
-        nums.sort()
-        return nums[n]
+        d={}
+        for i in nums:
+            if i not in d:
+                d[i]=1
+            else:
+                d[i]+=1
+            if len(nums)/2<d[i]:
+                return i
         
