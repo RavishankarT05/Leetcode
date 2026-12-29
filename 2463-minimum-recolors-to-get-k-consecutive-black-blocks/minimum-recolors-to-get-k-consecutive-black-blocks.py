@@ -13,5 +13,5 @@ class Solution(object):
                 count+=1
             b+=1
         ans.append(count)
-        print(ans)
+
         return min(ans)
