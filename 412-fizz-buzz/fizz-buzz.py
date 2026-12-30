@@ -1,5 +1,5 @@
-class Solution(object):
-    def fizzBuzz(self, n):
+class Solution:
+    def fizzBuzz(self, n: int) -> list[str]:
         a=[]
         for i in range(1,n+1):
             if i%3==0 and i%5==0:
@@ -10,7 +10,4 @@ class Solution(object):
                 a.append("Buzz")
             else:
                 a.append(str(i))
-        # a.remove(a[0])
         return a
-
-        
