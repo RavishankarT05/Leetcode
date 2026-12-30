@@ -1,9 +1,8 @@
-class Solution(object):
-    def mostWordsFound(self, sentences):
-        max_words=0
+class Solution:
+    def mostWordsFound(self, sentences: list[str]) -> int:
+        count=0
         for i in sentences:
-            words=len(i.split())
-            if words>max_words:
-                max_words=words
-        return max_words
-        
+            space=i.count(" ")
+            if count<space:
+                count=space
+        return count+1
