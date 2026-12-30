@@ -1,5 +1,5 @@
-class Solution(object):
-    def maxSubArray(self, nums):
+class Solution:
+    def maxSubArray(self, nums: list[int]) -> int:
         sum=0
         max=min(nums)
         for i in nums:
@@ -9,5 +9,3 @@ class Solution(object):
             if sum<0:
                 sum=0
         return max
-        
-        
