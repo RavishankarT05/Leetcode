@@ -1,8 +1,12 @@
-class Solution(object):
-    def numIdenticalPairs(self, nums):
+class Solution:
+    def numIdenticalPairs(self, nums: list[int]) -> int:
+        d={}
         count=0
-        for i in range(len(nums)):
-            for j in range(i+1,len(nums)):
-                if nums[i]==nums[j]:
-                    count+=1
+        for i in nums:
+            if i not in d:
+                d[i]=1
+            else:
+                d[i]+=1
+        for j in d.values():
+            count+=j*(j-1)//2
         return count
