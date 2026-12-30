@@ -1,11 +1,10 @@
-class Solution(object):
-    def smallerNumbersThanCurrent(self, nums):
-        a=[]
-        count=0
-        for i in nums:
-            for j in nums:
-                if i>j:
-                    count+=1
-            a.append(count)
+class Solution:
+    def smallerNumbersThanCurrent(self, nums: list[int]) -> list[int]:
+        arr=[]
+        for i in range(len(nums)):
             count=0
-        return a
+            for j in range(len(nums)):
+                if nums[j]<nums[i]:
+                    count+=1
+            arr.append(count)
+        return arr
