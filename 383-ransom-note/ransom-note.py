@@ -1,7 +1,11 @@
-class Solution(object):
-    def canConstruct(self, ransomNote, magazine):
+class Solution:
+    def canConstruct(self, ransomNote: str, magazine: str) -> bool:
+        magazine=list(magazine)
         for i in ransomNote:
-            if ransomNote.count(i)>magazine.count(i):
+            if i not in magazine:
                 return False
+            else:
+                magazine.remove(i)
         return True
-        
+
+
