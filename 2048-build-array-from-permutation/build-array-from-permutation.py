@@ -1,7 +1,6 @@
-class Solution(object):
-    def buildArray(self, nums):
-        arr=[]
+class Solution:
+    def buildArray(self, nums: list[int]) -> list[int]:
+        arr=nums[:]
         for i in range(len(nums)):
-            arr.append(nums[nums[i]])
+            arr[i]=nums[nums[i]]
         return arr
-        
