@@ -6,7 +6,6 @@ class Solution:
                 d[i]=1
             else:
                 d[i]+=1
-        print(d)
         for keys,valuse in d.items():
             if valuse==1:
                 if k==1:
