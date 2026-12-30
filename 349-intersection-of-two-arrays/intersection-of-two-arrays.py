@@ -1,8 +1,9 @@
-class Solution(object):
-    def intersection(self, nums1, nums2):
-        a=[]
+class Solution:
+    def intersection(self, nums1: list[int], nums2: list[int]) -> list[int]:
+        nums1=list(set(nums1))
+        nums2=list(set(nums2))
+        arr=[]
         for i in nums1:
             if i in nums2:
-                a.append(i)
-        a=list(set(a))
-        return a
+                arr.append(i)
+        return arr
