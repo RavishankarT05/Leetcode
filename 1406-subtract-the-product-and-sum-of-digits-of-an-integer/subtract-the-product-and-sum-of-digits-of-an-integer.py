@@ -1,10 +1,7 @@
-class Solution(object):
-    def subtractProductAndSum(self, n):
-        a=list(map(int,str(n)))
-        pro=1
-        sum=0
-        for i in a:
-            pro*=i
-        for j in a:
-            sum+=j
-        return pro-sum
+class Solution:
+    def subtractProductAndSum(self, n: int) -> int:
+        n=list(map(int,str(n)))
+        pr=1
+        for i in n:
+            pr*=i
+        return pr-sum(n)
