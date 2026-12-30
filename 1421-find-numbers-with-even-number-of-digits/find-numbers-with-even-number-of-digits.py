@@ -1,7 +1,8 @@
-class Solution(object):
-    def findNumbers(self, nums):
+class Solution:
+    def findNumbers(self, nums: list[int]) -> int:
         count=0
         for i in nums:
-            if len(str(i))%2==0:
+            arr=list(map(int,str(i)))
+            if len(arr)%2==0:
                 count+=1
         return count
