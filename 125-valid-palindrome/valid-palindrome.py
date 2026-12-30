@@ -1,6 +1,16 @@
-class Solution(object):
-    def isPalindrome(self, s):
-        a=s.strip()
-        a=a.lower()
-        b=re.sub(r'[^a-zA-Z0-9]','',a)
-        return str(b)==str(b)[::-1]
+class Solution:
+    def isPalindrome(self, s: str) -> bool:
+        a=""
+        for i in s:
+            i=i.replace(" ","")
+            for j in i:
+                if j.isalnum():
+                    a+=j.lower()
+        z,y=0,len(a)-1
+        while z<y:
+            if a[z]!=a[y]:
+                return False
+            z+=1
+            y-=1
+        return True
+                
