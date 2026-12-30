@@ -1,13 +1,15 @@
-class Solution(object):
-    def maxProfit(self, prices):
+class Solution:
+    def maxProfit(self, prices: list[int]) -> int:
         a,b=0,1
-        ans=0
+        max=0
         while a<len(prices) and b<len(prices):
-            if prices[a]>prices[b]:
-                a=b
-                b+=1
+            if prices[b]<prices[a]:
+                a+=1
+                b=a+1
             else:
-                if ans<prices[b]-prices[a]:
-                    ans=prices[b]-prices[a]
+                if max<prices[b]-prices[a]:
+                    max=prices[b]-prices[a]
                 b+=1
-        return ans
+        return max
+
+            
