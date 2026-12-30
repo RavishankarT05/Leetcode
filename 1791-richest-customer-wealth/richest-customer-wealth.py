@@ -1,8 +1,8 @@
-class Solution(object):
-    def maximumWealth(self, accounts):
-        max_wealth=0
+class Solution:
+    def maximumWealth(self, accounts: list[list[int]]) -> int:
+        count=0
         for i in accounts:
-            wealth=sum(i)
-            if max_wealth<wealth:
-                max_wealth=wealth
-        return max_wealth
+            s=sum(i)
+            if count<s:
+                count=s
+        return count
