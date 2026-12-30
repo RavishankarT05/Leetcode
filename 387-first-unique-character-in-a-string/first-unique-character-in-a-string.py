@@ -1,12 +1,11 @@
-class Solution(object):
-    def firstUniqChar(self, s):
-        a=0
-        arr=[]
+class Solution:
+    def firstUniqChar(self, s: str) -> int:
+        a=[]
         for i in s:
-            if i not in arr:
-                arr.append(i)
-        while a<len(arr):
-            if s.count(arr[a])==1:
-                return s.index(arr[a])
-            a+=1
+            if i not in a:
+                a.append(i)
+        for i in a:
+            if s.count(i)==1:
+                return s.index(i)
         return -1
+        
