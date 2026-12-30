@@ -1,11 +1,11 @@
-class Solution(object):
-    def generate(self, numRows):
-        a=[]
+class Solution:
+    def generate(self, numRows: int) -> list[list[int]]:
+        arr=[]
         for i in range(numRows):
+            a=[]
             count=1
-            b=[]
             for j in range(i+1):
-                b.append(count)        
+                a.append(count)
                 count=count*(i-j)//(j+1)
-            a.append(b)
-        return a
+            arr.append(a)
+        return arr
