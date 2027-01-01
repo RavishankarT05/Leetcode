@@ -11,6 +11,5 @@ class Solution:
                 if max<(b-a)*height[b]:
                     max=(b-a)*height[b]
                 b-=1
-            print(max)
         return max
                 
