@@ -1,13 +1,16 @@
-class Solution(object):
-    def maxArea(self, height):
+class Solution:
+    def maxArea(self, height: list[int]) -> int:
         a,b=0,len(height)-1
-        count=0
+        max=0
         while a<b:
-            if count<(min(height[a],height[b]))*(b-a):
-                count=(min(height[a],height[b]))*(b-a)
             if height[a]<height[b]:
+                if max<(b-a)*height[a]:
+                    max=(b-a)*height[a]
                 a+=1
             else:
+                if max<(b-a)*height[b]:
+                    max=(b-a)*height[b]
                 b-=1
-        return count
-        
+            print(max)
+        return max
+                
