@@ -1,17 +1,11 @@
-class Solution(object):
-    def removeDuplicates(self, nums):
-        # for i in nums:
-        #     a=nums.count(i)
-        #     while a>1:
-        #         nums.remove(i)
-        #         a-=1
-
-        a,b=0,1
-        while b<len(nums):
-            if nums[a]==nums[b]:
-                b+=1
-            else:
+class Solution:
+    def removeDuplicates(self, nums: list[int]) -> int:
+        arr=[]
+        a=0
+        while a<len(nums):
+            if nums[a] not in arr:
+                arr.append(nums[a])
                 a+=1
-                nums[a],nums[b]=nums[b],nums[a]
-                b+=1
-        return a+1
+            else:
+                nums.remove(nums[a])
+        
