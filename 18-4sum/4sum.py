@@ -1,7 +1,6 @@
 class Solution:
     def fourSum(self, nums: list[int], target: int) -> list[list[int]]:
         nums.sort()
-        print(nums)
         arr=[]
         for h in range(len(nums)-3):
             if h>0 and nums[h]==nums[h-1]:
