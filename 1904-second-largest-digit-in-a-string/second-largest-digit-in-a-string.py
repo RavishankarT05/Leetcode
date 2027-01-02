@@ -8,5 +8,4 @@ class Solution:
         a.sort()
         if len(a)<=1:
             return -1
-        print(a)
         return a[-2]
